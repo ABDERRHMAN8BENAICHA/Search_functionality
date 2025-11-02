@@ -18,9 +18,9 @@ cities = [
 ]
 
 
-def search_city(text):
+def search_city(text:str)->list:
     result_search = []
     for city in cities:
-        if city[0]+city[1] == text :
+        if city[0:2] == text :
             result_search.append(city)
     return result_search
