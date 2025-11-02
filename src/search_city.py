@@ -19,12 +19,12 @@ cities = [
 
 
 def search_city(text:str)->list:
-    result_search = []
     if text == "*" :
         return cities
     elif len(text) < 2 :
         return []
-    for city in cities:
-        if text.lower() in city.lower() :
-            result_search.append(city)
+    result_search = [
+        city for city in cities
+        if text.lower() in city.lower()
+    ]
     return result_search
