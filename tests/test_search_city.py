@@ -18,3 +18,6 @@ def test_search_city_VA_return_Valencia_and_Vancouver():
 
 def test_search_city_va_return_Valencia_and_Vancouver():
     assert search_city("va") == ["Valencia","Vancouver"]
+
+def test_search_city_ape_return_Budapest():
+    assert search_city("ape") == ["Budapest"]
