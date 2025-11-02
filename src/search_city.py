@@ -1,2 +1,2 @@
-def search_city():
+def search_city(text):
     pass
