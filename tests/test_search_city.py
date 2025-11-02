@@ -6,3 +6,6 @@ def test_search_city_callable():
 
 def test_search_city_null_value_return_not_data():
     assert search_city() == None
+
+def test_search_city_A_value_return_not_data():
+    assert search_city("") == None
